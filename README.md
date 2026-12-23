@@ -85,6 +85,8 @@ The project includes a full **Netlify Functions + Netlify Database (Postgres) + 
    - Optional: `GEMINI_MODEL` = `gemini-3.5-flash`
 3. **Deploy** (push to Git or run `netlify deploy --prod` from the Netlify CLI). Netlify automatically provisions the Postgres database (triggered by `@netlify/database` in `package.json`), applies `netlify/database/migrations/20261221094000_init_nuvoraai.sql`, and bundles `netlify/functions/api.mjs` at `/api/*`.
 4. Note: **Netlify Database** requires a Credit-based Netlify plan. Do **not** set `GEMINI_API_KEY` inside `netlify.toml` (it won't be available to Functions at runtime) or with a `VITE_` prefix (it would leak to the browser).
+   
+   **Live Demo Link:** https://cool-cupcake-ff6d5c.netlify.app/
 
 ## Security Notes
 

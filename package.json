@@ -1,0 +1,49 @@
+{
+  "name": "nuvoraai-personal-companion",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "NuvoraAi – Your Personal AI Companion. Full-stack intelligent personal AI chatbot with React, Tailwind CSS, Node.js, SQLite, authentication, personal memory, voice, and Gemini AI.",
+  "scripts": {
+    "dev": "concurrently -k -n SERVER,CLIENT -c magenta,cyan \"npm run server\" \"npm run client\"",
+    "server": "node --watch server/index.js",
+    "server:start": "node server/index.js",
+    "client": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node server/index.js",
+    "test:api": "node server/scripts/smoke-test.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "@netlify/blobs": "^11.1.15",
+    "@netlify/database": "^2.0.6",
+    "@netlify/functions": "^7.1.1",
+    "clsx": "^2.1.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.1.0",
+    "highlight.js": "^11.11.1",
+    "lucide-react": "^0.511.0",
+    "mammoth": "^1.9.1",
+    "motion": "^15.0.3",
+    "multer": "^2.0.1",
+    "pdf-parse": "^1.1.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-markdown": "^10.1.0",
+    "rehype-highlight": "^7.0.2",
+    "remark-gfm": "^4.0.1",
+    "tailwind-merge": "^3.7.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.7",
+    "@vitejs/plugin-react": "^4.4.1",
+    "concurrently": "^9.1.2",
+    "tailwindcss": "^4.1.7",
+    "vite": "^6.3.5"
+  }
+}
